@@ -1,13 +1,13 @@
 {
-  "refreshed_at": "2026-11-20T15:39:02.915471+00:00",
-  "as_of": "2026-11-20",
+  "refreshed_at": "2026-12-04T08:19:17.764912+00:00",
+  "as_of": "2026-12-04",
   "datasets": {
     "returns.monthly": {
       "status": "ok",
-      "rows": 5081,
+      "rows": 5094,
       "sources": {
-        "yahoo": 4651,
-        "fred": 443
+        "yahoo": 4663,
+        "fred": 444
       }
     },
     "macro.indicators": {
@@ -40,16 +40,16 @@
     },
     "holdings.lookthrough": {
       "status": "ok",
-      "rows": 13107,
+      "rows": 13113,
       "sources": {
-        "ishares": 13107
+        "ishares": 13113
       }
     },
     "fundamentals.edgar": {
       "status": "ok",
-      "rows": 5900,
+      "rows": 5871,
       "sources": {
-        "sec_edgar": 5900
+        "sec_edgar": 5871
       }
     }
   },
@@ -78,14 +78,14 @@
       "dataset": "returns.monthly",
       "source": "yahoo",
       "status": "ok",
-      "rows": 4651,
+      "rows": 4663,
       "synthetic": false
     },
     {
       "dataset": "returns.monthly",
       "source": "fred",
       "status": "ok",
-      "rows": 443,
+      "rows": 444,
       "synthetic": false
     },
     {
@@ -234,7 +234,7 @@
       "dataset": "holdings.lookthrough",
       "source": "ishares",
       "status": "ok",
-      "rows": 13107,
+      "rows": 13113,
       "synthetic": false
     },
     {
@@ -246,7 +246,7 @@
       "dataset": "fundamentals.edgar",
       "source": "sec_edgar",
       "status": "ok",
-      "rows": 5900,
+      "rows": 5871,
       "synthetic": false
     }
   ]
