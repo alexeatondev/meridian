@@ -46,7 +46,7 @@ A sample is committed in `examples/sample-run/`.
 | `notebooks/` | Jupyter workbenches (PM, research, compliance/audit) |
 | `infra/` | AWS CDK app: hosted Meridian stack and cost guard |
 | `.github/workflows/` | CI, deploy, manage-users, agent-run, data-refresh |
-| `docs/` | Product, architecture, compliance, user guides, interfaces, hosting & operations |
+| `docs/` | Product, architecture, compliance, user guides, interfaces, hosting & operations; new to investment terms? start with the [business glossary](docs/20-business-glossary.md) |
 
 ## Hosted app
 Live at https://d3maw6l4k5cc0v.cloudfront.net (AWS us-east-2, CDK in `infra/`). Users are invited by an admin; deploys, user changes and agent runs go through GitHub Actions with OIDC (no stored AWS keys). See `docs/14-hosting-and-operations.md`.
